@@ -7,14 +7,12 @@
 - 聊天模型走 `/v1/chat/completions`。
 - 生图模型走 `/v1/images/generations`。
 - `gemini-3-pro-image-preview` 是 image-capable 模型，不是 LLM chat model，不能走 `/v1/chat/completions`。
-- MiMo 不经过本代理，仍由 OpenClaw 的 `xiaomi-coding/mimo-v2.5` provider 处理。
 
 ## 当前模型
 
 Chat:
 
-- `gemini-3.1-pro-preview` -> `google/gemini-3.1-pro-preview`
-- `gemini-3.1-flash-lite-preview` -> `google/gemini-3.1-flash-lite-preview`
+- `gemini-3.5-flash` -> `google/gemini-3.5-flash`
 - `grok-4.20-non-reasoning` -> `xai/grok-4.20-non-reasoning`
 
 Image:
@@ -90,7 +88,7 @@ Chat:
 curl -sS http://127.0.0.1:18792/v1/chat/completions \
   -H "Content-Type: application/json" \
   --data '{
-    "model": "gemini-3.1-flash-lite-preview",
+    "model": "gemini-3.5-flash",
     "messages": [{"role": "user", "content": "Reply with only OK."}],
     "max_tokens": 16
   }'
