@@ -1,0 +1,47 @@
+{
+  "listen": {
+    "host": "127.0.0.1",
+    "port": 18792
+  },
+  "vertex": {
+    "host": "aiplatform.googleapis.com",
+    "project": "gen-lang-client-0746366363",
+    "location": "global",
+    "openApiBasePath": "/v1beta1/projects/gen-lang-client-0746366363/locations/global/endpoints/openapi",
+    "generateContentApiVersion": "v1"
+  },
+  "limits": {
+    "maxBodyBytes": 52428800,
+    "upstreamTimeoutMs": 120000
+  },
+  "reasoning": {
+    "googleChatDefault": "minimal"
+  },
+  "models": {
+    "chat": [
+      {
+        "id": "gemini-3.5-flash",
+        "upstream": "google/gemini-3.5-flash",
+        "owned_by": "google",
+        "contextWindow": 1048576
+      },
+      {
+        "id": "grok-4.20-non-reasoning",
+        "upstream": "xai/grok-4.20-non-reasoning",
+        "owned_by": "xai",
+        "contextWindow": 1048576
+      }
+    ],
+    "image": [
+      {
+        "id": "gemini-3-pro-image-preview",
+        "upstream": "gemini-3-pro-image-preview",
+        "owned_by": "google",
+        "responseModalities": [
+          "TEXT",
+          "IMAGE"
+        ]
+      }
+    ]
+  }
+}

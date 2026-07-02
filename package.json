@@ -1,0 +1,21 @@
+{
+  "name": "gcloud-openai-proxy",
+  "version": "1.0.0",
+  "description": "Local proxy that bridges OpenAI-compatible requests to Google Cloud Vertex AI API",
+  "type": "module",
+  "main": "proxy.mjs",
+  "scripts": {
+    "start": "node proxy.mjs",
+    "dev": "node --watch proxy.mjs",
+    "test": "node --test",
+    "doctor": "bash scripts/doctor.sh",
+    "smoke": "bash scripts/smoke-test.sh",
+    "restart": "bash scripts/restart.sh",
+    "install-launchagent": "bash scripts/install-launchagent.sh"
+  },
+  "keywords": ["vertex-ai", "gemini", "grok", "openai-compatible", "proxy", "google-cloud"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
